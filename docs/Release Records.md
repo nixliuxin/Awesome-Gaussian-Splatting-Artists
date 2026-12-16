@@ -20,9 +20,9 @@ Times are Pacific (America/Los_Angeles). Use the Pages deployment's success time
 
 | Published | Release tag | Deployment and source | What changed |
 | --- | --- | --- | --- |
-| 2026-12-01 21:38 | `content-261201` | [8217668792](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/46818465797/job/143246284150) · `4bd1e63a` | Correct the creator ID and move the corresponding cover and gallery assets to the matching content path. |
+| 2026-12-01 21:38 | `site-content-261201` | [8217668792](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/46818465797/job/143246284150) · `4bd1e63a` | Correct the creator ID and move the corresponding cover and gallery assets to the matching content path. |
 | 2026-11-12 00:27 | `site-v0.1.1` | [7732180406](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/43182970447/job/131063598666) · `eabf1bca` | Render profiles at build time, introduce a real 404 page and add a sitemap, robots file, icons and smaller share image. |
-| 2026-11-07 16:48 | `content-261107` | [7629337953](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/42431327553/job/128580853130) · `1fa0069a` | Update site links to the renamed Awesome Gaussian Splatting Artists repository. |
+| 2026-11-07 16:48 | `site-content-261107` | [7629337953](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/42431327553/job/128580853130) · `1fa0069a` | Update site links to the renamed Awesome Gaussian Splatting Artists repository. |
 
 ### Earlier production evidence
 
@@ -67,8 +67,17 @@ These records are preserved for reference but are not assigned release dates or 
 
 ### Recording releases
 
-Use English annotated `site-vX.Y.Z` for site software, with the first real public release numbered V0.1.0 by default. Attach a tag only when the actual source of that release is verified. Compatible fixes raise patch; meaningful compatible abilities raise minor; breaking a published interface raises major. Keep earlier known deployments and source gaps in the ledger without fabricating tags.
+Use `site-vX.Y.Z` for released website behavior and reusable design. A new site starts at V0.1.0 unless it already has a design generation. An explicitly new generation or a breaking public contract change raises major; a meaningful new visitor capability raises minor; a fix or an incremental design change raises patch. Only tag the verified source of the actual release. A known public milestone may have a version in this ledger without a Git tag if the exact source is missing.
 
-Use English annotated `content-YYMMDD` for independently published site content with a verified Git source. Add `-02`, `-03` for distinct same-day events. Content-only changes do not raise the software version. Store untraceable and CMS-only updates with their provider receipt or content revision instead.
+Changing profile rendering, search, filtering or reusable directory design is site software. Adding or correcting a creator entry, cover or gallery through the existing directory is editorial content. An independently distributed snapshot of the creator data, if introduced, gets its own record rather than raising the website version. Use `site-content-YYMMDD` for independent updates with a verified source, with `-02` or `-03` for distinct releases on the same day. CMS-only or untraceable updates keep their dated provider receipt or content revision without a Git tag.
 
-Record one deployment event even if it gets both tags. Use America/Los_Angeles dates. Keep previews, failures, rollbacks and unchanged redeployments outside both version sequences.
+A mixed release still has one deployment receipt. It may link a `site-vX.Y.Z` tag and a separate content tag for the same source, but it never gets an extra date tag for the same software version. Use America/Los_Angeles dates. Refactors, infrastructure changes without visitor impact, previews, failures, rollbacks and identical redeploys stay in the technical record.
+
+### Content tag migration
+
+On December 16, 2026, `content-*` was renamed to `site-content-*`. The original publication dates, site software versions, and tagged commits did not change.
+
+| Previous tag | Current tag | Original commit |
+| --- | --- | --- |
+| `content-261201` | [`site-content-261201`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/tree/site-content-261201) | [`4bd1e63a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/4bd1e63a9ccfe4b45efd4e88ea5a6aa9b6f899fa) |
+| `content-261107` | [`site-content-261107`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/tree/site-content-261107) | [`1fa0069a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/1fa0069ad35bccce427b50a5cc21e8758584ef5d) |
