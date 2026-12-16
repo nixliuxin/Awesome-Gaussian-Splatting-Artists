@@ -2,7 +2,19 @@
 
 [Volumography](https://volumography.com/) is the website built by this repository's [GitHub Pages workflow](../.github/workflows/deploy.yml) from the `release` branch. The package version and changes only on `main` do not number the public site.
 
-## Verified production releases
+## User updates
+
+| Pacific date | What directory visitors can see or do |
+| --- | --- |
+| 2026-12-01 | The Raconteur entry shows its matching cover and gallery. |
+| 2026-11-12 · V0.1.1 | Creator profiles are available to search engines as rendered pages; broken links now show a proper not-found page and shared links use a smaller preview image. |
+| 2026-11-07 | Directory links point to the renamed Awesome Gaussian Splatting Artists repository. |
+
+The original public directory is V0.1.0; its exact launch receipt is missing. Directory entries, artwork and editorial corrections are content updates. Rebuilds, dependency changes and unverified deployments belong below rather than in these notes.
+
+## Deployment and source records
+
+### Verified production releases
 
 Times are Pacific (America/Los_Angeles). Use the Pages deployment's success time when retained, or the completed deployment job for older records. The original public directory is the V0.1.0 baseline. Older records no longer have a complete original launch receipt, so that baseline does not have a source tag.
 
@@ -12,11 +24,11 @@ Times are Pacific (America/Los_Angeles). Use the Pages deployment's success time
 | 2026-11-12 00:27 | `site-v0.1.1` | [7732180406](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/43182970447/job/131063598666) · `eabf1bca` | Render profiles at build time, introduce a real 404 page and add a sitemap, robots file, icons and smaller share image. |
 | 2026-11-07 16:48 | `content-261107` | [7629337953](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/42431327553/job/128580853130) · `1fa0069a` | Update site links to the renamed Awesome Gaussian Splatting Artists repository. |
 
-## Earlier production evidence
+### Earlier production evidence
 
 On 2026-04-04, [Pages deployment 4268456127](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/23976152220/job/69933481938) completed from `43d0838f5223352e55f25262f0f890fe3da139ec` after correcting the build lockfile. No separate reader-facing change or original-launch evidence is established for that operational recovery.
 
-## Earlier records without a production-success receipt
+### Earlier records without a production-success receipt
 
 These records are preserved for reference but are not assigned release dates or tags. “Inactive” is the state that GitHub still exposes; it does not tell us exactly when the site started serving that deployment. The time here is when GitHub created the record, not a verified publication time.
 
@@ -53,7 +65,7 @@ These records are preserved for reference but are not assigned release dates or 
 | 2026-01-16 05:44 | [3644252889](https://github.com/nixliuxin/Awesome-Volumography-Creators/actions/runs/21068648013/job/60592162453) | `f05fbda2` | Failed or errored | chore: trigger deploy |
 | 2026-01-16 05:41 | [3644232660](https://github.com/nixliuxin/Awesome-Volumography-Creators/actions/runs/21068559537/job/60591857780) | `eb05c0cf` | Failed or errored | chore: change deploy trigger to release branch |
 
-## Recording releases
+### Recording releases
 
 Use English annotated `site-vX.Y.Z` for site software, with the first real public release numbered V0.1.0 by default. Attach a tag only when the actual source of that release is verified. Compatible fixes raise patch; meaningful compatible abilities raise minor; breaking a published interface raises major. Keep earlier known deployments and source gaps in the ledger without fabricating tags.
 
