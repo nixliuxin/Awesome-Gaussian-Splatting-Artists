@@ -1,32 +1,39 @@
 # Release Records
 
-[Volumography](https://volumography.com/) is the website built by this repository's [GitHub Pages workflow](../.github/workflows/deploy.yml) from the `release` branch. The package version and changes only on `main` do not number the public site.
+Software and design, editorial content, and deployment evidence for [Volumography](https://volumography.com/). Dates and times are Pacific. Production comes from the release branch through the [GitHub Pages workflow](../.github/workflows/deploy.yml). The package version and changes on main alone do not define a published site version.
 
-## User updates
+The original directory, the early redesign, tag and sort controls, and the public submission flow are all recorded. The April deployment delivered a real visitor-facing feature set, not just the final lockfile fix. Older inactive deployments remain receipts, not assumed launches.
 
-| Pacific date | What directory visitors can see or do |
-| --- | --- |
-| 2026-12-01 | The Raconteur entry shows its matching cover and gallery. |
-| 2026-11-12 · V0.1.1 | Creator profiles are available to search engines as rendered pages; broken links now show a proper not-found page and shared links use a smaller preview image. |
-| 2026-11-07 | Directory links point to the renamed Awesome Gaussian Splatting Artists repository. |
+## Site software and design
 
-The original public directory is V0.1.0; its exact launch receipt is missing. Directory entries, artwork and editorial corrections are content updates. Rebuilds, dependency changes and unverified deployments belong below rather than in these notes.
+A release date and a commit date record different events. A verified development checkpoint may have a software tag without a public launch. Historical output without equivalent Git source stays in the record without a fabricated tag.
 
-## Deployment and source records
-
-### Verified production releases
-
-Times are Pacific (America/Los_Angeles). Use the Pages deployment's success time when retained, or the completed deployment job for older records. The original public directory is the V0.1.0 baseline. Older records no longer have a complete original launch receipt, so that baseline does not have a source tag.
-
-| Published | Release tag | Deployment and source | What changed |
+| Version / tag | Live / commit time | What changed | Evidence |
 | --- | --- | --- | --- |
-| 2026-12-01 21:38 | `site-content-261201` | [8217668792](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/46818465797/job/143246284150) · `4bd1e63a` | Correct the creator ID and move the corresponding cover and gallery assets to the matching content path. |
-| 2026-11-12 00:27 | `site-v0.1.1` | [7732180406](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/43182970447/job/131063598666) · `eabf1bca` | Render profiles at build time, introduce a real 404 page and add a sitemap, robots file, icons and smaller share image. |
-| 2026-11-07 16:48 | `site-content-261107` | [7629337953](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/42431327553/job/128580853130) · `1fa0069a` | Update site links to the renamed Awesome Gaussian Splatting Artists repository. |
+| `site-v0.4.1` | Live 2026-11-12 00:27 · Commit 2026-11-12 00:26 | Render profiles at build time, add a real 404 and search metadata, and deliver a smaller share image. | Production; source verified · [`eabf1bca`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/eabf1bca6eaa741e0a5ec0f3be7a09b74e03c4df) · [Receipt 1](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/43182970447/job/131063598666) |
+| `site-v0.4.0` | Live 2026-04-04 02:29 · Commit 2026-04-04 02:28 | Add the public submission link and instructions, a site disclaimer, a primary navigation action, and refreshed sharing metadata. | Production; source verified · [`43d0838f`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/43d0838f5223352e55f25262f0f890fe3da139ec) · [Receipt 1](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/23976152220/job/69933481938) · The successful Pages job ran on 43d0838f. That commit resolves the lockfile but includes the submission feature from 100f56d. |
+| `site-v0.3.5` | Commit 2026-02-03 21:20 | Align grayscale, link underline, and the type scale. | Source checkpoint; public launch unverified · [`7cdce76c`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/7cdce76c45d01c46f344acf6aaa0ca5fc00147ef) |
+| `site-v0.3.4` | Commit 2026-02-01 13:39 | Improve the hero layout and navigation hover transitions and fix hover tracking. | Source checkpoint; public launch unverified · [`25adb973`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/25adb9732d2a365a9ee1e2874faffa8b69f220ea) |
+| `site-v0.3.3` | Commit 2026-01-16 11:17 | Fix layout movement when the filtered creator count changes and retain the image build improvements. | Source checkpoint; public launch unverified · [`c4b19aa3`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/c4b19aa31288a4466ee39c528b30acdafd974c42) |
+| `site-v0.3.2` | Commit 2026-01-16 10:52 | Align the filter bar in one row, group its buttons with sorting, and highlight Clear when filters are active. | Source checkpoint; public launch unverified · [`905d27d7`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/905d27d78a32cf45a97f5234622e21c5bd87759a) |
+| `site-v0.3.1` | Commit 2026-01-16 09:22 | Improve the creator cards and bring the blue palette and glow treatment into one reusable design. | Source checkpoint; public launch unverified · [`c7f852a7`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/c7f852a73dda4f283a7cd1346246803fe28b5faf) |
+| `site-v0.3.0` | Commit 2026-01-16 08:03 | Let visitors browse creator tags and sort entries by date, with a refreshed visual treatment. | Source checkpoint; public launch unverified · [`6ad97dcd`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/6ad97dcd7b49dfedb462f0d6ea1cbfea090461ca) · The original Pages deployment is inactive and no success receipt remains; this is a source checkpoint. |
+| `site-v0.2.0` | Commit 2026-01-16 03:58 | Replace the initial page layout with a distinct OS-inspired recursive grid. | Source checkpoint; public launch unverified · [`3aa25834`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/3aa25834e6fed7e6876521ba1dffdd51b8caed98) |
+| `site-v0.1.0` | Commit 2026-01-15 23:40 | Record the initial runnable website and creator directory structure. | Source checkpoint; public launch unverified · [`ebc64e31`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/ebc64e31b6aefcb8e36ec0f8192d5fb65520e938) · The early deploy records do not establish public availability. The date here is the source commit, not a public launch date. |
 
-### Earlier production evidence
+## Site editorial content
 
-On 2026-04-04, [Pages deployment 4268456127](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/23976152220/job/69933481938) completed from `43d0838f5223352e55f25262f0f890fe3da139ec` after correcting the build lockfile. No separate reader-facing change or original-launch evidence is established for that operational recovery.
+Standalone editorial updates do not raise the software version.
+
+| Content tag | Published (Pacific) | Change | Source and delivery evidence |
+| --- | --- | --- | --- |
+| `site-content-261201` | 2026-12-01 21:38 | Correct the Raconteur creator entry | [`4bd1e63a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/4bd1e63a9ccfe4b45efd4e88ea5a6aa9b6f899fa) · [Receipt 1](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/46818465797/job/143246284150) · GitHub Pages production deployment 8217668792 completed on 2026-12-01 Pacific.  |
+| `site-content-261107` | 2026-11-07 16:48 | Update the directory repository links | [`1fa0069a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/1fa0069ad35bccce427b50a5cc21e8758584ef5d) · [Receipt 1](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/42431327553/job/128580853130) · GitHub Pages production deployment 7629337953 completed on 2026-11-07 Pacific.  |
+| `site-content-260404` | 2026-04-04 02:29 | Refresh the listed creator artwork and cover files shipped with the launch update. | [`43d0838f`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/43d0838f5223352e55f25262f0f890fe3da139ec) · [Receipt 1](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/actions/runs/23976152220/job/69933481938) |
+
+## Deployment and early evidence
+
+The following records are platform events, not additional software versions. Failed attempts, retries, cache diagnostics and maintenance without a user-facing change do not consume another version. The version table states what the source and publication evidence can establish.
 
 ### Earlier records without a production-success receipt
 
@@ -65,19 +72,20 @@ These records are preserved for reference but are not assigned release dates or 
 | 2026-01-16 05:44 | [3644252889](https://github.com/nixliuxin/Awesome-Volumography-Creators/actions/runs/21068648013/job/60592162453) | `f05fbda2` | Failed or errored | chore: trigger deploy |
 | 2026-01-16 05:41 | [3644232660](https://github.com/nixliuxin/Awesome-Volumography-Creators/actions/runs/21068559537/job/60591857780) | `eb05c0cf` | Failed or errored | chore: change deploy trigger to release branch |
 
-### Recording releases
+## Historical tag migration
 
-Use `site-vX.Y.Z` for released website behavior and reusable design. A new site starts at V0.1.0 unless it already has a design generation. An explicitly new generation or a breaking public contract change raises major; a meaningful new visitor capability raises minor; a fix or an incremental design change raises patch. Only tag the verified source of the actual release. A known public milestone may have a version in this ledger without a Git tag if the exact source is missing.
+This one-time backfill does not rewrite the commit graph. Each previous name below keeps a link to its original commit; a reused version label is not a substitute for that historical commit link.
 
-Changing profile rendering, search, filtering or reusable directory design is site software. Adding or correcting a creator entry, cover or gallery through the existing directory is editorial content. An independently distributed snapshot of the creator data, if introduced, gets its own record rather than raising the website version. Use `site-content-YYMMDD` for independent updates with a verified source, with `-02` or `-03` for distinct releases on the same day. CMS-only or untraceable updates keep their dated provider receipt or content revision without a Git tag.
-
-A mixed release still has one deployment receipt. It may link a `site-vX.Y.Z` tag and a separate content tag for the same source, but it never gets an extra date tag for the same software version. Use America/Los_Angeles dates. Refactors, infrastructure changes without visitor impact, previews, failures, rollbacks and identical redeploys stay in the technical record.
-
-### Content tag migration
-
-On December 16, 2026, `content-*` was renamed to `site-content-*`. The original publication dates, site software versions, and tagged commits did not change.
-
-| Previous tag | Current tag | Original commit |
+| Previous name | Original commit | Current record |
 | --- | --- | --- |
-| `content-261201` | [`site-content-261201`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/tree/site-content-261201) | [`4bd1e63a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/4bd1e63a9ccfe4b45efd4e88ea5a6aa9b6f899fa) |
-| `content-261107` | [`site-content-261107`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/tree/site-content-261107) | [`1fa0069a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/1fa0069ad35bccce427b50a5cc21e8758584ef5d) |
+| `site-v0.1.1` | [`eabf1bca`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/eabf1bca6eaa741e0a5ec0f3be7a09b74e03c4df) | `site-v0.4.1` |
+| `content-261201` | [`4bd1e63a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/4bd1e63a9ccfe4b45efd4e88ea5a6aa9b6f899fa) | `site-content-261201` |
+| `content-261107` | [`1fa0069a`](https://github.com/nixliuxin/Awesome-Gaussian-Splatting-Artists/commit/1fa0069ad35bccce427b50a5cc21e8758584ef5d) | `site-content-261107` |
+
+## Recording releases
+
+Use `site-vX.Y.Z` for site software: a new generation or incompatible public contract raises major, a meaningful new capability raises minor, and smaller fixes or design refinements raise patch. Use `site-content-YYMMDD` for editorial updates, with `-02` or `-03` for separate releases on the same day. Retries, rebuilds and maintenance do not raise a version by themselves.
+
+Record public availability and the source commit time separately. Give a verified source checkpoint a commit date, not an invented launch date. Software and content may share one real receipt. Tags and annotations are English. Keep tags immutable after this backfill.
+
+Build production releases from committed source and retain the deployment receipt. Add newly recovered historical evidence as a note, without moving an existing tag.
