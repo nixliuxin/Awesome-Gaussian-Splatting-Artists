@@ -149,3 +149,5 @@ All creator images displayed on this site and repository are copyrighted by thei
 <p align="center">
   <sub>All works © their respective creators</sub>
 </p>
+
+See the [website release records](docs/Release%20Records.md) for software versions, content updates, and production deployment receipts.
