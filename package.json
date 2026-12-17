@@ -10,7 +10,11 @@
     "preview": "npx vite preview",
     "manifest": "node scripts/generate-manifest.js",
     "card": "node _dev/social-cards/generate.mjs",
-    "card:preview": "npx serve _dev/social-cards -l 3210"
+    "card:preview": "npx serve _dev/social-cards -l 3210",
+    "wire:hooks": "node scripts/wire-hooks.mjs",
+    "check:commit-msg": "node scripts/check-commit-msg.mjs --self-test",
+    "postinstall": "node scripts/wire-hooks.mjs",
+    "check": "npm run check:commit-msg"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.18",
